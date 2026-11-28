@@ -23,7 +23,7 @@
 <a href="#about">About</a>
 <a href="#why">Why Choose</a>
 <a href="#booking">Booking</a>
-<button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+<!-- <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button> -->
 </nav>
 </div>
 </header>
@@ -90,6 +90,6 @@
 Nana Wellness Massage
 </footer>
 
-<script>const root=document.documentElement;const key='nw_theme';const toggle=document.getElementById('themeToggle');function apply(t){if(t==='light'){root.classList.add('light');toggle.textContent='☀️'}else{root.classList.remove('light');toggle.textContent='🌙'}}const saved=localStorage.getItem(key);if(saved){apply(saved)}else if(window.matchMedia('(prefers-color-scheme:dark)').matches){apply('dark')}else{apply('light')}toggle.addEventListener('click',()=>{const isLight=root.classList.contains('light');const next=isLight?'dark':'light';localStorage.setItem(key,next);apply(next)});</script>
+<!-- <script>const root=document.documentElement;const key='nw_theme';const toggle=document.getElementById('themeToggle');function apply(t){if(t==='light'){root.classList.add('light');toggle.textContent='☀️'}else{root.classList.remove('light');toggle.textContent='🌙'}}const saved=localStorage.getItem(key);if(saved){apply(saved)}else if(window.matchMedia('(prefers-color-scheme:dark)').matches){apply('dark')}else{apply('light')}toggle.addEventListener('click',()=>{const isLight=root.classList.contains('light');const next=isLight?'dark':'light';localStorage.setItem(key,next);apply(next)});</script> -->
 </body>
 </html>
